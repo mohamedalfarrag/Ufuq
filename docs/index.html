@@ -3,13 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>أفق 6.2 | شاشة رئيسية عربية لأجهزة Android TV و Google TV</title>
-<meta name="description" content="أفق 6.2 شاشة رئيسية عربية مجانية بالكامل لأجهزة Android TV و Google TV: مواقيت الصلاة والأذان، والقرآن الكريم، والذهب والعملات، والمباريات، والطقس. بلا إعلانات ولا جمع للبيانات. رمز Downloader ‏1954475">
+<title>أفق 6.2 | شاشة رئيسية عربية للعائلة على Android TV و Google TV</title>
+<meta name="description" content="أفق 6.2 شاشة رئيسية عربية مجانية بالكامل للعائلة كلها على Android TV و Google TV: مواقيت الصلاة والأذان، والقرآن الكريم والمصحف المعلّم، ولعبة «تحدّي العيلة»، والمباريات، والذهب والعملات، والطقس. بلا إعلانات ولا جمع للبيانات. رمز Downloader ‏1954475">
 <meta property="og:type" content="website">
-<meta property="og:title" content="أفق 6.2 | شاشة رئيسية عربية لتلفازك">
+<meta property="og:title" content="أفق 6.2 | شاشة رئيسية عربية للعائلة كلها">
 <meta property="og:description" content="مجانية بالكامل، بلا إعلانات، بلا اشتراك، ولا تجمع أي بيانات. رمز Downloader ‏1954475">
 <meta property="og:image" content="https://mohamedalfarrag.github.io/Ufuq/img6/hero.jpg">
 <meta property="og:url" content="https://mohamedalfarrag.github.io/Ufuq/">
+<link rel="alternate" hreflang="ar" href="https://mohamedalfarrag.github.io/Ufuq/">
+<link rel="alternate" hreflang="en" href="https://mohamedalfarrag.github.io/Ufuq/en/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="logo/icon_512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -134,6 +136,17 @@ footer .soc{display:flex;flex-wrap:wrap;gap:10px}
 footer .soc a{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-s);padding:8px 14px;font-weight:700;color:var(--text)}
 footer .soc a:hover{border-color:var(--amber);color:var(--amber)}
 footer small{display:block;margin-top:6px;opacity:.85}
+.navr{display:flex;align-items:center;gap:14px}
+.lang{color:var(--muted);font-weight:600;font-size:15px}
+.lang:hover{color:var(--amber)}
+.fam{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:.2s}
+.fc:hover{border-color:var(--amber)}
+.fc img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.fc>div{padding:18px 22px 22px}
+.fc .tag{color:var(--amber);font-weight:700;font-size:14px}
+.fc h3{font-size:22px;font-weight:800;margin-top:2px}
+.fc p{color:var(--muted);font-size:16px;margin-top:4px}
 
 @media (max-width:900px){
   .links{display:none}
@@ -143,7 +156,7 @@ footer small{display:block;margin-top:6px;opacity:.85}
   .split .media{order:-1}
 }
 @media (max-width:600px){
-  .grid,.steps{grid-template-columns:1fr}
+  .grid,.steps,.fam{grid-template-columns:1fr}
   section{padding:60px 0}
   .hero{padding-top:40px}
   .cta .btn,.codebox{width:100%;justify-content:center}
@@ -178,46 +191,56 @@ footer small{display:block;margin-top:6px;opacity:.85}
 <nav><div class="wrap">
   <a class="brand" href="#"><img src="logo/ufuq-logo-ar.svg" alt="أفق" width="104" height="44"></a>
   <div class="links">
-    <a href="#features">الجديد</a>
+    <a href="#family">للعائلة</a>
+    <a href="#features">المزايا</a>
     <a href="#themes">الثيمات</a>
     <a href="#screens">الصفحات</a>
     <a href="#install">التحميل</a>
     <a href="#faq">الأسئلة</a>
   </div>
-  <a class="btn btn-amber" href="#install">حمّل أفق</a>
+  <div class="navr"><a class="lang latin" href="en/" hreflang="en">English</a><a class="btn btn-amber" href="#install">حمّل أفق</a></div>
 </div></nav>
 
 <header class="hero">
   <div class="wrap">
     <span class="ver">الإصدار <b>6.2</b> متاح الآن</span>
     <img class="logo" src="logo/ufuq-logo.svg" alt="أفق Ufuq TV" width="440" height="234">
-    <h1>شاشة رئيسية <span>عربية</span> لتلفازك</h1>
+    <h1>شاشة رئيسية عربية <span>للعائلة كلها</span></h1>
     <div class="horizon"></div>
-    <p class="lead">مواقيت الصلاة والأذان، والقرآن الكريم، والذهب والعملات، والمباريات والطقس، وجميع تطبيقاتك في واجهة عربية هادئة واحدة.</p>
+    <p class="lead">الأذان والقرآن للكبار، والمباريات والأخبار للشباب، ولعبة «تحدّي العيلة» للسهرة مع الأولاد، وجميع تطبيقاتك في واجهة عربية هادئة على تلفاز البيت.</p>
     <div class="checks"><span>مجاني بالكامل</span><span>بلا إعلانات</span><span>بلا اشتراك</span><span>لا يجمع أي بيانات</span></div>
     <div class="cta">
       <a class="btn btn-amber" href="#install">طريقة التثبيت</a>
       <div class="codebox"><small>رمز<br><span class="latin">Downloader</span></small><b>1954475</b></div>
     </div>
   </div>
-  <div class="tvwrap"><div class="tv"><img src="img6/hero.jpg" alt="الشاشة الرئيسية لأفق 6.0 بالثيم الإسلامي ومواقيت الصلاة" width="1600" height="900"></div></div>
+  <div class="tvwrap"><div class="tv"><img src="img6/hero.jpg" alt="الشاشة الرئيسية لأفق بثيم النحاسي: ساعة ومواقيت الصلاة" width="1600" height="900"></div></div>
 </header>
 
+<section id="family" class="alt"><div class="wrap">
+  <div class="head"><div class="eyebrow">للعائلة كلها</div><h2>شاشة يجتمع حولها البيت</h2><p>أفق ليس شاشة مواقيت فقط: لكل فرد في البيت ما يحبه، من الكبير إلى الصغير.</p></div>
+  <div class="fam">
+    <div class="fc"><img src="img6/quiz.jpg" alt="سؤال من لعبة تحدّي العيلة" width="1600" height="900" loading="lazy"><div><span class="tag">للسهرة مع الأولاد</span><h3>«تحدّي العيلة»</h3><p>لعبة أسئلة من 2 إلى 6 لاعبين، بأكثر من 5,000 سؤال في 10 مجالات، من السهل إلى الصعب، بالريموت فقط.</p></div></div>
+    <div class="fc"><img src="img6/quran.jpg" alt="المصحف المعلّم في أفق" width="1600" height="900" loading="lazy"><div><span class="tag">للوالدين والأجداد</span><h3>الأذان والقرآن الكريم</h3><p>شاشة الأذان في وقت كل صلاة، والمصحف بخط كبير، و«المصحف المعلّم» لحفظ القرآن آية آية مع الشيخ.</p></div></div>
+    <div class="fc"><img src="img6/matches.jpg" alt="صفحة المباريات في أفق" width="1600" height="900" loading="lazy"><div><span class="tag">للشباب</span><h3>المباريات والأخبار</h3><p>مباريات فريقك وترتيب الدوري بالعربية، وأهم الأخبار في شريط هادئ أسفل الشاشة.</p></div></div>
+    <div class="fc"><img src="img6/calendar.jpg" alt="التقويم في أفق" width="1600" height="900" loading="lazy"><div><span class="tag">للبيت كله</span><h3>اليوم والطقس والأسعار</h3><p>التقويم الهجري والميلادي والتذكيرات، والطقس، وأسعار الذهب والعملات في بلدك.</p></div></div>
+  </div>
+</div></section>
+
 <section id="features"><div class="wrap">
-  <div class="head"><div class="eyebrow">الجديد في 6.0</div><h2>هوية جديدة، ومزايا لم تكن في أفق من قبل</h2></div>
+  <div class="head"><div class="eyebrow">المزايا</div><h2>كل ما يحتاجه البيت في مكان واحد</h2></div>
   <div class="grid">
-    <div class="f"><div class="ic"><svg class="i"><use href="#i-palette"/></svg></div><h3>هوية جديدة كاملة</h3><p>شعار وألوان وأيقونات وقوائم جديدة في كل صفحات التطبيق.</p></div>
-    <div class="f"><div class="ic"><svg class="i"><use href="#i-screen"/></svg></div><h3>ثيمات جديدة</h3><p>الغروب والليل والنحاسي والنجيلة والجريدة والبورصة، إلى جانب الإسلامي والرياضي.</p></div>
-    <div class="f"><div class="ic"><svg class="i"><use href="#i-cal"/></svg></div><h3>صفحة «يومي»</h3><p>التقويم الميلادي والهجري، والأذكار، والورد والختمة، والتذكيرات، والمؤقت.</p></div>
-    <div class="f"><div class="ic"><svg class="i"><use href="#i-mosque"/></svg></div><h3>شاشة الأذان كاملة</h3><p>شاشة كاملة بصوت الأذان في وقت كل صلاة.</p></div>
-    <div class="f"><div class="ic"><svg class="i"><use href="#i-coin"/></svg></div><h3>الذهب والعملات</h3><p>أسعار في 10 دول عربية، مع رسم بياني للأسبوع والشهر.</p></div>
-    <div class="f"><div class="ic"><svg class="i"><use href="#i-ball"/></svg></div><h3>المباريات والترتيب</h3><p>بالعربية، ومنها الدوري المصري والسعودي والبطولات العربية.</p></div>
-    <div class="f"><div class="ic"><svg class="i"><use href="#i-cloud"/></svg></div><h3>صفحة طقس جديدة</h3><p>الساعات القادمة وتوقعات الأسبوع والخريطة.</p></div>
-    <div class="f"><div class="ic"><svg class="i"><use href="#i-screen"/></svg></div><h3>شاشات توقف جديدة</h3><p>فيديو، وسماء حيّة، وساعة تناظرية، والتذكيرات.</p></div>
-    <div class="f"><div class="ic"><svg class="i"><use href="#i-image"/></svg></div><h3>خلفية تتبدّل تلقائياً</h3><p>من صور أفق، أو من صورك، أو من الإنترنت.</p></div>
     <div class="f"><div class="ic"><svg class="i"><use href="#i-quiz"/></svg></div><h3>«تحدّي العيلة»</h3><p>لعبة معلومات عامة لـ 2 إلى 6 لاعبين بأكثر من 5,000 سؤال. جديد في 6.2.</p></div>
     <div class="f"><div class="ic"><svg class="i"><use href="#i-book"/></svg></div><h3>«المصحف المعلّم»</h3><p>للحفظ: الحصري أو المنشاوي يقرأ آية آية وأنت تردد، مع التكرار و«اختبرني». جديد في 6.2.</p></div>
-    <div class="f"><div class="ic"><svg class="i"><use href="#i-radio"/></svg></div><h3>إذاعة نداء الإسلام</h3><p>من مكة المكرمة، بجانب إذاعة القرآن الكريم.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-mosque"/></svg></div><h3>شاشة الأذان كاملة</h3><p>شاشة كاملة بصوت الأذان في وقت كل صلاة، حتى فوق شاشة التوقف.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-radio"/></svg></div><h3>أكثر من 170 إذاعة</h3><p>قرّاء وتلاوات وتفسير وأذكار، مع المفضّلة وآخر ما سمعته.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-cal"/></svg></div><h3>صفحة «يومي»</h3><p>التقويم الميلادي والهجري، والأذكار، والورد والختمة، والتذكيرات، والمؤقت.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-ball"/></svg></div><h3>المباريات والترتيب</h3><p>بالعربية، ومنها الدوري المصري والسعودي والبطولات العربية.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-coin"/></svg></div><h3>الذهب والعملات</h3><p>أسعار في 10 دول عربية، مع رسم بياني للأسبوع والشهر.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-cloud"/></svg></div><h3>الطقس</h3><p>الساعات القادمة وتوقعات الأسبوع والخريطة.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-screen"/></svg></div><h3>ثيمات تناسب كل بيت</h3><p>النحاسي والغروب والليل والمحراب والفوانيس والمآذن، والنجيلة للرياضة، والجريدة والبورصة.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-screen"/></svg></div><h3>شاشات توقف هادئة</h3><p>سماء حيّة، وساعة تناظرية، وفيديو، وصور، والتذكيرات.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-image"/></svg></div><h3>خلفية تتبدّل تلقائياً</h3><p>من صور أفق، أو من صورك، أو من الإنترنت.</p></div>
     <div class="f"><div class="ic"><svg class="i"><use href="#i-globe"/></svg></div><h3>واجهة بالإنجليزية أيضاً</h3><p>من الإعدادات ‹ اللغة.</p></div>
   </div>
 </div></section>
@@ -225,34 +248,34 @@ footer small{display:block;margin-top:6px;opacity:.85}
 <section id="themes" class="alt"><div class="wrap">
   <div class="head"><div class="eyebrow">الثيمات</div><h2>مظهر يناسب منزلك</h2><p>غيّر الثيم بضغطة واحدة من الشاشة الرئيسية، والضغطة الطويلة تفتح قائمة الثيمات.</p></div>
   <div class="tabs" id="tabs1">
-    <button class="on" data-img="t-mihrab" data-cap="المحراب: نافذة مزخرفة ومواقيت الصلاة على شكل قباب">المحراب</button>
-    <button data-img="t-night" data-cap="الليل: مسجد تحت النجوم وساعة هادئة">الليل</button>
+    <button class="on" data-img="t-copper" data-cap="النحاسي: ساعة تناظرية وفانوس نحاسي">النحاسي</button>
     <button data-img="t-sunset" data-cap="الغروب: سماء بنفسجية ومواقيت في الجانب">الغروب</button>
-    <button data-img="t-copper" data-cap="النحاسي: ساعة تناظرية وفانوس نحاسي">النحاسي</button>
+    <button data-img="t-night" data-cap="الليل: مسجد تحت النجوم وساعة هادئة">الليل</button>
+    <button data-img="t-mihrab" data-cap="المحراب: نافذة مزخرفة ومواقيت الصلاة على شكل قباب">المحراب</button>
     <button data-img="t-lantern" data-cap="الفوانيس: ذهبي على أسود، وقائمة مواقيت جانبية">الفوانيس</button>
-    <button data-img="t-green" data-cap="النجيلة: أخضر زمردي وزخرفة هادئة">النجيلة</button>
+    <button data-img="t-minaret" data-cap="المآذن: أخضر زمردي ومآذن هادئة">المآذن</button>
+    <button data-img="t-sports" data-cap="النجيلة (الرياضي): ملعب أخضر، والمباراة القادمة والترتيب وأخبار الكرة">النجيلة</button>
     <button data-img="t-modern" data-cap="العصري: ساعة كبيرة ومواقيت وأخبار في تقسيم نظيف">العصري</button>
-    <button data-img="t-sports" data-cap="الرياضي: ملعب أخضر وأخبار الكرة في الوسط">الرياضي</button>
-    <button data-img="t-classic" data-cap="الكلاسيكي: بطاقات على ورق جريدة للمباريات والصرف والمواقيت والأخبار">الكلاسيكي</button>
-    <button data-img="t-finance" data-cap="الاقتصادي: الذهب والصرف والبورصة والأخبار الاقتصادية">الاقتصادي</button>
-    <button data-img="t-photo" data-cap="صورة: المنتصف خالٍ وصورة الخلفية في الواجهة">الصورة</button>
+    <button data-img="t-classic" data-cap="الجريدة: بطاقات على ورق جريدة للمباريات والصرف والمواقيت والأخبار">الجريدة</button>
+    <button data-img="t-finance" data-cap="البورصة: الذهب والصرف والبورصة والأخبار الاقتصادية">البورصة</button>
+    <button data-img="t-photo" data-cap="الصورة: المنتصف خالٍ وصورة الخلفية في الواجهة">الصورة</button>
   </div>
-  <div class="stage"><div class="shot"><img id="img1" src="img6/t-mihrab.jpg" alt="ثيم أفق" width="1600" height="900"></div><p id="cap1">المحراب: نافذة مزخرفة ومواقيت الصلاة على شكل قباب</p></div>
+  <div class="stage"><div class="shot"><img id="img1" src="img6/t-copper.jpg" alt="ثيم أفق" width="1600" height="900"></div><p id="cap1">النحاسي: ساعة تناظرية وفانوس نحاسي</p></div>
 </div></section>
 
 <section id="screens"><div class="wrap">
   <div class="head"><div class="eyebrow">الصفحات</div><h2>كل ما يهمك في مكان واحد</h2><p>صفحات كاملة بتبويبات واضحة، تنتقل بينها بأسهم الريموت.</p></div>
   <div class="tabs" id="tabs2">
-    <button class="on" data-img="news" data-cap="الأخبار: عناوين مع معاينة الخبر المختار">الأخبار</button>
+    <button class="on" data-img="quiz" data-cap="تحدّي العيلة: سؤال لكل لاعب بدوره، مع حذف إجابة وتبديل السؤال">تحدّي العيلة</button>
+    <button data-img="quran" data-cap="القرآن الكريم: المصحف بخط كبير، و«المصحف المعلّم» للحفظ">القرآن</button>
+    <button data-img="news" data-cap="الأخبار: عناوين مع معاينة الخبر المختار">الأخبار</button>
     <button data-img="matches" data-cap="المباريات: المباراة القادمة ثم باقي المباريات لفريقك وللدوريات">المباريات</button>
-    <button data-img="table" data-cap="الترتيب: جدول الدوري بالعربية">الترتيب</button>
     <button data-img="gold" data-cap="الذهب والعملات: أسعار الدول مع رسم بياني">الذهب</button>
     <button data-img="calendar" data-cap="التقويم: الميلادي والهجري معاً، مع المناسبات والتذكيرات">التقويم</button>
-    <button data-img="weather" data-cap="الطقس: الحرارة والساعات القادمة وتوقعات الأسبوع والخريطة" data-veil="1">الطقس</button>
-    <button data-img="quran" data-cap="القرآن الكريم: المصحف بصفحتين متجاورتين، مع التلاوة واختيار القارئ">القرآن</button>
-    <button data-img="saver" data-cap="شاشة التوقف: فيديو هادئ مع الوقت والصلاة القادمة">شاشة التوقف</button>
+    <button data-img="weather" data-cap="الطقس: الحرارة والساعات القادمة وتوقعات الأسبوع والخريطة">الطقس</button>
+    <button data-img="saver" data-cap="شاشة التوقف: ساعة هادئة مع الصلاة القادمة">شاشة التوقف</button>
   </div>
-  <div class="stage" id="stage2"><div class="shot"><img id="img2" src="img6/news.jpg" alt="صفحة من أفق" width="1600" height="900" loading="lazy"><div class="veil"></div></div><p id="cap2">الأخبار: عناوين مع معاينة الخبر المختار</p></div>
+  <div class="stage" id="stage2"><div class="shot"><img id="img2" src="img6/quiz.jpg" alt="صفحة من أفق" width="1600" height="900" loading="lazy"><div class="veil"></div></div><p id="cap2">تحدّي العيلة: سؤال لكل لاعب بدوره، مع حذف إجابة وتبديل السؤال</p></div>
 </div></section>
 
 <section class="alt"><div class="wrap split">
@@ -263,7 +286,8 @@ footer small{display:block;margin-top:6px;opacity:.85}
       <li>مصحف المدينة بصفحتين متجاورتين</li>
       <li>تلاوة متزامنة مع الصفحة، مع اختيار القارئ</li>
       <li>المصحف الملوّن بأحكام التجويد، وتفسير كل آية</li>
-      <li>إذاعة القرآن الكريم وإذاعة نداء الإسلام</li>
+      <li>«المصحف المعلّم»: الحصري أو المنشاوي آية آية للحفظ، مع التكرار و«اختبرني»</li>
+      <li>أكثر من 170 إذاعة للقرآن والتلاوات والتفسير</li>
       <li>المصحف الملوّن والتفسير بإذن من مشروع المصحف الإلكتروني بجامعة الملك سعود</li>
     </ul>
   </div>
@@ -301,6 +325,7 @@ footer small{display:block;margin-top:6px;opacity:.85}
     <details><summary>هل أفق مجاني حقاً؟</summary><p>نعم، مجاني بالكامل، بلا إعلانات ولا اشتراكات ولا مزايا مدفوعة.</p></details>
     <details><summary>هل يحذف الواجهة الأصلية للتلفاز؟</summary><p>لا. أفق تطبيق عادي، ويمكنك العودة إلى الواجهة الأصلية للتلفاز في أي وقت من الإعدادات.</p></details>
     <details><summary>كيف أحدّث أفق؟</summary><p>يبحث أفق عن التحديثات تلقائياً ويعرض عليك التحديث الجديد. ويمكنك أيضاً التحديث في أي وقت من <span class="latin">Downloader</span> بالرمز نفسه، مع بقاء إعداداتك كما هي.</p></details>
+    <details><summary>كيف أجعل زر <span class="latin">Home</span> يفتح أفق؟</summary><p>كثير من الأجهزة تسمح باختيار أفق شاشةً رئيسية من إعدادات أفق ‹ زر <span class="latin">Home</span>. وفي <span class="latin">Google TV</span> ثبّت تطبيق <span class="latin">Button Mapper</span> المجاني من المتجر، والخطوات مكتوبة في الصفحة نفسها داخل أفق.</p></details>
     <details><summary>هل يعمل في أي دولة؟</summary><p>نعم. اختر مدينتك أو اتركه يحددها تلقائياً، وتُضبط طريقة حساب المواقيت حسب بلدك.</p></details>
     <details><summary>هل يعمل على تلفاز سامسونج أو إل جي؟</summary><p>لا، فهذه التلفازات لا تعمل بنظام أندرويد. أفق لأجهزة <span class="latin">Android TV</span> و <span class="latin">Google TV</span> فقط، ومنها TCL وتوشيبا وشاومي وأجهزة البث.</p></details>
     <details><summary>لديّ مشكلة أو اقتراح، كيف أتواصل؟</summary><p>راسلنا عبر قناة تليجرام <a href="https://t.me/ufuqtv" style="color:var(--amber)">t.me/ufuqtv</a>.</p></details>
@@ -328,7 +353,7 @@ function tabs(id,img,cap,stage){
   document.querySelectorAll('#'+id+' button').forEach(b=>b.addEventListener('click',()=>{
     document.querySelectorAll('#'+id+' button').forEach(x=>x.classList.remove('on'));
     b.classList.add('on');
-    document.getElementById(img).src='img6/'+b.dataset.img+'.jpg';
+    document.getElementById(img).src=document.getElementById(img).src.replace(/[^/]+\.jpg$/,b.dataset.img+'.jpg');
     document.getElementById(cap).textContent=b.dataset.cap;
     if(stage)document.getElementById(stage).classList.toggle('vv',!!b.dataset.veil);
   }));

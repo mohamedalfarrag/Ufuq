@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ufuq 6.2 | A free Arabic home screen for the whole family on Android TV and Google TV</title>
+<meta name="description" content="Ufuq 6.2 is a completely free Arabic home screen for the whole family on Android TV and Google TV: prayer times and Adhan, the Holy Quran and the Teaching Mushaf, the Family Challenge game, football, gold and currencies, and weather. No ads, no data collection. Downloader code 1954475">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ufuq 6.2 | A home screen for the whole family">
+<meta property="og:description" content="Completely free, no ads, no subscription, and no data collection. Downloader code 1954475">
+<meta property="og:image" content="https://mohamedalfarrag.github.io/Ufuq/img6/en/hero.jpg">
+<meta property="og:url" content="https://mohamedalfarrag.github.io/Ufuq/en/">
+<link rel="alternate" hreflang="ar" href="https://mohamedalfarrag.github.io/Ufuq/">
+<link rel="alternate" hreflang="en" href="https://mohamedalfarrag.github.io/Ufuq/en/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../logo/icon_512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* هوية 6.0 */
+  --night:#160826; --dusk:#241040; --logo-a:#2b0050; --logo-b:#5929b1;
+  --surface:#ffffff0d; --surface2:#ffffff14; --line:#ffffff17;
+  --text:#f5eefc; --muted:#a290bd;
+  --amber:#f6a54a; --on-amber:#2a1038; --pink:#ff327a; --violet:#8853ee; --violet-soft:#b9a2ff;
+  --r:12px; --r-s:8px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,Tajawal,system-ui,sans-serif;background:var(--night);color:var(--text);line-height:1.7;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:
+  radial-gradient(ellipse 80% 50% at 50% 0,#4b2a8a55 0,transparent 70%),
+  linear-gradient(var(--night),var(--dusk))}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.latin{font-family:Poppins,sans-serif;unicode-bidi:isolate;direction:ltr;display:inline-block}
+h1,h2{text-wrap:balance}
+.grid>*,.split>*,.steps>*{min-width:0}
+
+/* شريط التنقل */
+nav{position:sticky;top:0;z-index:20;background:#160826e6;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand img{height:44px;width:auto}
+.links{display:flex;gap:28px;font-weight:500;color:var(--muted)}
+.links a:hover{color:var(--amber)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:17px;border-radius:var(--r-s);padding:12px 26px;border:1px solid transparent;transition:.2s}
+.btn-amber{background:var(--amber);color:var(--on-amber)}
+.btn-amber:hover{transform:translateY(-2px)}
+.btn-ghost{background:var(--surface2);border-color:var(--line);color:var(--text)}
+.btn-ghost:hover{border-color:var(--amber);color:var(--amber)}
+nav .btn{padding:8px 18px;font-size:15px}
+
+/* الواجهة */
+.hero{position:relative;padding:64px 0 0;text-align:center;overflow:hidden}
+.ver{display:inline-flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-s);padding:6px 14px;color:var(--violet-soft);font-weight:700;font-size:15px}
+.ver b{background:var(--amber);color:var(--on-amber);border-radius:6px;padding:0 10px;font-family:Poppins;font-size:14px}
+.hero .logo{width:min(440px,78%);margin:26px auto 0}
+.hero h1{font-size:clamp(26px,3.6vw,44px);font-weight:800;line-height:1.3;margin:22px auto 0}
+.hero h1 span{color:var(--amber)}
+.horizon{height:2px;width:min(520px,70%);margin:22px auto 0;background:linear-gradient(90deg,transparent,var(--amber),var(--pink),transparent)}
+.hero p.lead{font-size:clamp(17px,1.6vw,19px);color:var(--muted);margin:20px auto 0;max-width:720px;text-wrap:pretty}
+.checks{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 24px;margin:24px auto 0;font-weight:500}
+.checks span::before{content:"✓";color:var(--amber);font-weight:800;margin-inline-end:7px}
+.cta{display:flex;justify-content:center;align-items:stretch;flex-wrap:wrap;gap:14px;margin-top:32px}
+.codebox{display:flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:6px 20px}
+.codebox small{color:var(--muted);font-size:14px;line-height:1.3;text-align:start}
+.codebox b{font-family:Poppins;font-weight:600;font-size:28px;letter-spacing:4px;color:var(--amber);line-height:1.2}
+.tvwrap{max-width:1000px;margin:52px auto 0;padding:0 20px}
+.tv{border-radius:var(--r) var(--r) 0 0;padding:10px 10px 0;background:var(--surface2);border:1px solid var(--line);border-bottom:0}
+.tv img{border-radius:var(--r-s) var(--r-s) 0 0;width:100%}
+
+/* الأقسام */
+section{padding:84px 0}
+.alt{background:#0000002e}
+.head{text-align:center;max-width:700px;margin:0 auto 42px}
+.head h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;line-height:1.3}
+.head p{color:var(--muted);font-size:18px;margin-top:10px}
+.eyebrow{color:var(--amber);font-weight:700;font-size:15px;letter-spacing:1px}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.f{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px;transition:.2s}
+.f:hover{border-color:var(--amber)}
+.f .ic{display:flex;width:46px;height:46px;align-items:center;justify-content:center;border-radius:var(--r-s);background:var(--surface2);color:var(--amber);margin-bottom:14px}
+.f h3{font-size:20px;font-weight:700}
+.f p{color:var(--muted);font-size:16px;margin-top:4px}
+
+/* تبويبات المجلّد */
+.tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:4px;max-width:980px;margin:0 auto}
+.tabs button{font:inherit;font-weight:500;font-size:16px;cursor:pointer;color:var(--muted);background:#00000061;border:0;border-top:3px solid transparent;border-radius:var(--r-s) var(--r-s) 0 0;padding:9px 20px 7px;margin-top:6px}
+.tabs button.on{background:var(--logo-b);color:var(--amber);font-weight:700;border-top-color:var(--amber);padding:12px 22px;margin-top:0}
+.tabs button:hover:not(.on){color:var(--text)}
+.stage{max-width:980px;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-top:2px solid var(--logo-b);border-radius:var(--r);padding:12px}
+.stage .shot{position:relative}
+.stage img{border-radius:var(--r-s);width:100%;aspect-ratio:16/9;object-fit:cover}
+.stage .veil{position:absolute;inset-inline-start:2.5%;top:2.5%;width:48%;height:8%;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);background:#2a145026;border-radius:6px;display:none}
+.stage.vv .veil{display:block}
+.stage p{text-align:center;color:var(--muted);margin:14px 6px 4px;font-size:17px}
+.gap{height:64px}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.split h2{font-size:clamp(28px,3.2vw,38px);font-weight:800;line-height:1.3;margin:6px 0 14px}
+.split ul{list-style:none;color:var(--muted);font-size:17px}
+.split li{padding:7px 0;padding-inline-start:28px;position:relative}
+.split li::before{content:"";position:absolute;inset-inline-start:2px;top:19px;width:10px;height:10px;border-radius:2px;background:var(--amber)}
+.split img{border-radius:var(--r);border:1px solid var(--line)}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.step::before{counter-increment:s;content:counter(s);font-family:Poppins;font-weight:600;font-size:20px;display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:var(--r-s);background:var(--amber);color:var(--on-amber);margin-bottom:14px}
+.step h3{font-size:20px}
+.step p{color:var(--muted);font-size:16px}
+.step b.latin{color:var(--amber);font-size:22px;letter-spacing:3px}
+.center{text-align:center;margin-top:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+.privacy{max-width:820px;margin:0 auto;text-align:center}
+.privacy .row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.privacy .row div{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 10px}
+.privacy .row svg{color:var(--amber);width:30px;height:30px}
+.privacy .row b{display:block;margin-top:6px}
+
+.faq{max-width:820px;margin:0 auto}
+details{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 22px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--amber);font-size:22px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{color:var(--muted);margin-top:8px}
+
+footer{border-top:1px solid var(--line);padding:40px 0;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer img{height:40px;width:auto;margin-bottom:8px}
+footer .soc{display:flex;flex-wrap:wrap;gap:10px}
+footer .soc a{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-s);padding:8px 14px;font-weight:700;color:var(--text)}
+footer .soc a:hover{border-color:var(--amber);color:var(--amber)}
+footer small{display:block;margin-top:6px;opacity:.85}
+.navr{display:flex;align-items:center;gap:14px}
+.lang{color:var(--muted);font-weight:600;font-size:15px}
+.lang:hover{color:var(--amber)}
+.fam{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:.2s}
+.fc:hover{border-color:var(--amber)}
+.fc img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.fc>div{padding:18px 22px 22px}
+.fc .tag{color:var(--amber);font-weight:700;font-size:14px}
+.fc h3{font-size:22px;font-weight:800;margin-top:2px}
+.fc p{color:var(--muted);font-size:16px;margin-top:4px}
+
+@media (max-width:900px){
+  .links{display:none}
+  .split{grid-template-columns:1fr}
+  .grid,.steps{grid-template-columns:1fr 1fr}
+  .privacy .row{grid-template-columns:1fr 1fr}
+  .split .media{order:-1}
+}
+@media (max-width:600px){
+  .grid,.steps,.fam{grid-template-columns:1fr}
+  section{padding:60px 0}
+  .hero{padding-top:40px}
+  .cta .btn,.codebox{width:100%;justify-content:center}
+  .tvwrap{padding:0 12px;margin-top:40px}
+  .tabs button{padding:8px 12px 6px;font-size:15px}
+  .tabs button.on{padding:10px 14px 8px}
+}
+</style>
+</head>
+<body>
+
+<!-- أيقونات خطية -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-.9 2-1.8 0-1.2-1-1.6-1-2.7 0-1 .8-1.5 1.8-1.5H17a4 4 0 0 0 4-4c0-4-4-8-9-8z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7" r="1"/><circle cx="15.5" cy="7.5" r="1"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-mosque" viewBox="0 0 24 24"><path d="M12 3c2 2 3 3.5 3 5.5H9C9 6.500 10 5 12 3zM6 21V12a6 6 0 0 1 12 0v9M3 21h18M12 21v-4"/></symbol>
+  <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M14.800 9.200c-.5-.8-1.500-1.200-2.800-1.200-1.700 0-2.800.8-2.800 2 0 3 5.600 1.200 5.600 4.200 0 1.200-1.200 2-2.800 2-1.300 0-2.400-.5-3-1.400M12 6v2m0 8v2"/></symbol>
+  <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8l3.500 2.500-1.300 4h-4.400l-1.300-4L12 8zM12 3v5M15.500 10.500l5-1.500M14.200 14.500l3 4M9.800 14.500l-3 4M8.500 10.500L3.500 9"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.5-8A6 6 0 0 1 18 9a4.500 4.500 0 0 1-.5 9H7z"/></symbol>
+  <symbol id="i-screen" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.500"/><path d="M21 16l-5-5-8 8"/></symbol>
+  <symbol id="i-quiz" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6"/><path d="M12 17h.01"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/><path d="M9 8h6"/></symbol>
+  <symbol id="i-lock"viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-radio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M8 8a5.700 5.700 0 0 0 0 8M16 8a5.700 5.700 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.800 5.500 3.800 9s-1.300 6.500-3.800 9c-2.500-2.500-3.800-5.500-3.800-9S9.500 5.500 12 3z"/></symbol>
+  <symbol id="i-free" viewBox="0 0 24 24"><path d="M20 12v8H4v-8M2 7h20v5H2zM12 22V7M12 7H7.500a2.500 2.500 0 0 1 0-5C11 2 12 7 12 7zm0 0h4.500a2.500 2.500 0 0 0 0-5C13 2 12 7 12 7z"/></symbol>
+  <symbol id="i-noad" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.600 5.600l12.800 12.800"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+</svg>
+
+<nav><div class="wrap">
+  <a class="brand" href="#"><img src="../logo/ufuq-logo.svg" alt="Ufuq" width="83" height="44"></a>
+  <div class="links">
+    <a href="#family">For the family</a>
+    <a href="#features">Features</a>
+    <a href="#themes">Themes</a>
+    <a href="#screens">Pages</a>
+    <a href="#install">Download</a>
+    <a href="#faq">FAQ</a>
+  </div>
+  <div class="navr"><a class="lang" href="../" hreflang="ar" lang="ar">العربية</a><a class="btn btn-amber" href="#install">Get Ufuq</a></div>
+</div></nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="ver">Version <b>6.2</b> is out now</span>
+    <img class="logo" src="../logo/ufuq-logo.svg" alt="Ufuq TV" width="440" height="234">
+    <h1>An Arabic home screen <span>for the whole family</span></h1>
+    <div class="horizon"></div>
+    <p class="lead">Adhan and Quran for the elders, football and news for the young, the "Family Challenge" game for evenings with the kids, and all your apps, in one calm interface on the family TV.</p>
+    <div class="checks"><span>Completely free</span><span>No ads</span><span>No subscription</span><span>No data collection</span></div>
+    <div class="cta">
+      <a class="btn btn-amber" href="#install">How to install</a>
+      <div class="codebox"><small>Downloader<br>code</small><b>1954475</b></div>
+    </div>
+  </div>
+  <div class="tvwrap"><div class="tv"><img src="../img6/en/hero.jpg" alt="Ufuq home screen with the Copper theme: clock and prayer times" width="1600" height="900"></div></div>
+</header>
+
+<section id="family" class="alt"><div class="wrap">
+  <div class="head"><div class="eyebrow">For the whole family</div><h2>A screen the whole home gathers around</h2><p>Ufuq is more than prayer times: there is something for everyone at home, young and old.</p></div>
+  <div class="fam">
+    <div class="fc"><img src="../img6/en/quiz.jpg" alt="A question from the Family Challenge game" width="1600" height="900" loading="lazy"><div><span class="tag">For evenings with the kids</span><h3>Family Challenge</h3><p>A quiz game for 2 to 6 players, with more than 5,000 questions in 10 fields, from easy to hard, played with the remote.</p></div></div>
+    <div class="fc"><img src="../img6/en/quran.jpg" alt="The Teaching Mushaf in Ufuq" width="1600" height="900" loading="lazy"><div><span class="tag">For parents and grandparents</span><h3>Adhan and the Holy Quran</h3><p>A full-screen Adhan at every prayer, the Mushaf in large print, and the "Teaching Mushaf" to memorize the Quran verse by verse with the Sheikh.</p></div></div>
+    <div class="fc"><img src="../img6/en/matches.jpg" alt="The matches page in Ufuq" width="1600" height="900" loading="lazy"><div><span class="tag">For the young</span><h3>Football and news</h3><p>Your team's matches and league standings, and the top headlines in a calm ticker at the bottom of the screen.</p></div></div>
+    <div class="fc"><img src="../img6/en/calendar.jpg" alt="The calendar in Ufuq" width="1600" height="900" loading="lazy"><div><span class="tag">For the whole home</span><h3>Your day, weather and prices</h3><p>Hijri and Gregorian calendar with reminders, the weather, and gold and currency prices in your country.</p></div></div>
+  </div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <div class="head"><div class="eyebrow">Features</div><h2>Everything the home needs, in one place</h2></div>
+  <div class="grid">
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-quiz"/></svg></div><h3>Family Challenge</h3><p>A general-knowledge game for 2 to 6 players with more than 5,000 questions. New in 6.2.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-book"/></svg></div><h3>Teaching Mushaf</h3><p>For memorization: Al-Husary or Al-Minshawi recites verse by verse while you repeat, with repetition and "Test me". New in 6.2.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-mosque"/></svg></div><h3>Full-screen Adhan</h3><p>A full screen with the Adhan at every prayer time, even over the screensaver.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-radio"/></svg></div><h3>More than 170 radio stations</h3><p>Reciters, recitations, Tafsir and Adhkar, with favorites and recently played.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-cal"/></svg></div><h3>"My Day" page</h3><p>Gregorian and Hijri calendar, Adhkar, daily Wird and Khatmah, reminders and a timer.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-ball"/></svg></div><h3>Matches and standings</h3><p>Including the Egyptian and Saudi leagues and Arab competitions.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-coin"/></svg></div><h3>Gold and currencies</h3><p>Prices in 10 Arab countries, with a chart for the week and the month.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-cloud"/></svg></div><h3>Weather</h3><p>The coming hours, the week's forecast and a map.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-screen"/></svg></div><h3>Themes for every home</h3><p>Copper, Sunset, Night, Mihrab, Lanterns and Minarets, Grass for football, Newspaper and Stock Market.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-screen"/></svg></div><h3>Calm screensavers</h3><p>Live sky, analog clock, video, photos and reminders.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-image"/></svg></div><h3>Changing wallpaper</h3><p>From Ufuq's photos, your own photos, or the internet.</p></div>
+    <div class="f"><div class="ic"><svg class="i"><use href="#i-globe"/></svg></div><h3>English interface</h3><p>From Settings › Language.</p></div>
+  </div>
+</div></section>
+
+<section id="themes" class="alt"><div class="wrap">
+  <div class="head"><div class="eyebrow">Themes</div><h2>A look that suits your home</h2><p>Change the theme with one press on the home screen; a long press opens the theme list.</p></div>
+  <div class="tabs" id="tabs1">
+    <button class="on" data-img="t-copper" data-cap="Copper: an analog clock and a copper lantern">Copper</button>
+    <button data-img="t-sunset" data-cap="Sunset: a violet sky with prayer times on the side">Sunset</button>
+    <button data-img="t-night" data-cap="Night: a mosque under the stars and a calm clock">Night</button>
+    <button data-img="t-mihrab" data-cap="Mihrab: an ornate window and dome-shaped prayer times">Mihrab</button>
+    <button data-img="t-lantern" data-cap="Lanterns: gold on black, with a side list of prayer times">Lanterns</button>
+    <button data-img="t-minaret" data-cap="Minarets: emerald green and quiet minarets">Minarets</button>
+    <button data-img="t-sports" data-cap="Grass (Sports): a green pitch, the next match, standings and football news">Grass</button>
+    <button data-img="t-modern" data-cap="Modern: a large clock, prayer times and news in a clean layout">Modern</button>
+    <button data-img="t-classic" data-cap="Newspaper: cards on newsprint for matches, rates, prayer times and news">Newspaper</button>
+    <button data-img="t-finance" data-cap="Stock Market: gold, exchange rates, stocks and business news">Stock Market</button>
+    <button data-img="t-photo" data-cap="Photo: a clear center with your wallpaper in front">Photo</button>
+  </div>
+  <div class="stage"><div class="shot"><img id="img1" src="../img6/en/t-copper.jpg" alt="Ufuq theme" width="1600" height="900"></div><p id="cap1">Copper: an analog clock and a copper lantern</p></div>
+</div></section>
+
+<section id="screens"><div class="wrap">
+  <div class="head"><div class="eyebrow">Pages</div><h2>Everything you care about, in one place</h2><p>Full pages with clear tabs, all navigated with the remote's arrows.</p></div>
+  <div class="tabs" id="tabs2">
+    <button class="on" data-img="quiz" data-cap="Family Challenge: each player answers in turn, with 'Remove an answer' and 'Swap question'">Family Challenge</button>
+    <button data-img="quran" data-cap="The Holy Quran: the Mushaf in large print, and the Teaching Mushaf for memorization">Quran</button>
+    <button data-img="news" data-cap="News: headlines with a preview of the selected story">News</button>
+    <button data-img="matches" data-cap="Matches: the next match, then the rest for your team and your leagues">Matches</button>
+    <button data-img="gold" data-cap="Gold and currencies: prices by country with a chart">Gold</button>
+    <button data-img="calendar" data-cap="Calendar: Gregorian and Hijri together, with occasions and reminders">Calendar</button>
+    <button data-img="weather" data-cap="Weather: temperature, the coming hours, the week's forecast and a map">Weather</button>
+    <button data-img="saver" data-cap="Screensaver: a calm clock with the next prayer">Screensaver</button>
+  </div>
+  <div class="stage" id="stage2"><div class="shot"><img id="img2" src="../img6/en/quiz.jpg" alt="A page from Ufuq" width="1600" height="900" loading="lazy"><div class="veil"></div></div><p id="cap2">Family Challenge: each player answers in turn, with 'Remove an answer' and 'Swap question'</p></div>
+</div></section>
+
+<section class="alt"><div class="wrap split">
+  <div>
+    <div class="eyebrow">The Holy Quran</div>
+    <h2>The Mushaf on your big screen</h2>
+    <ul>
+      <li>The Madinah Mushaf, with recitation in sync and a choice of reciters</li>
+      <li>The color-coded Tajweed Mushaf, and Tafsir for every verse</li>
+      <li>English translation of the meanings in the English interface</li>
+      <li>The Teaching Mushaf: Al-Husary or Al-Minshawi verse by verse for memorization, with repetition and "Test me"</li>
+      <li>More than 170 radio stations for Quran, recitations and Tafsir</li>
+    </ul>
+  </div>
+  <div class="media"><img src="../img6/en/quran.jpg" alt="The Mushaf page in Ufuq" width="1600" height="900" loading="lazy"></div>
+</div></section>
+
+<section id="install"><div class="wrap">
+  <div class="head"><div class="eyebrow">Download</div><h2>Install it in two minutes</h2><p>For Android TV and Google TV devices running Android 8 or newer.</p></div>
+  <div class="steps">
+    <div class="step"><h3>Get the Downloader app</h3><p>From the Google Play Store on your TV.</p></div>
+    <div class="step"><h3>Enter the code</h3><p><b class="latin">1954475</b><br>then press Go.</p></div>
+    <div class="step"><h3>Install Ufuq</h3><p>Allow Downloader to install apps the first time only. Updates then arrive from inside Ufuq.</p></div>
+  </div>
+  <div class="center">
+    <a class="btn btn-amber" href="https://github.com/mohamedalfarrag/Ufuq/releases/latest/download/Ufuq.apk">Direct download (APK)</a>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap privacy">
+  <div class="eyebrow">Privacy</div>
+  <div class="head" style="margin-bottom:0"><h2>Made purely for the sake of Allah</h2><p>Ufuq asks for no account and sends nothing to the developer. Your city is used only to calculate prayer times and show the weather.</p></div>
+  <div class="row">
+    <div><svg class="i"><use href="#i-free"/></svg><b>Free</b></div>
+    <div><svg class="i"><use href="#i-noad"/></svg><b>No ads</b></div>
+    <div><svg class="i"><use href="#i-user"/></svg><b>No account</b></div>
+    <div><svg class="i"><use href="#i-lock"/></svg><b>No data collection</b></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="head"><div class="eyebrow">FAQ</div><h2>Frequently asked questions</h2></div>
+  <div class="faq">
+    <details><summary>Is Ufuq really free?</summary><p>Yes, completely free, with no ads, no subscriptions and no paid features.</p></details>
+    <details><summary>Does it remove my TV's original interface?</summary><p>No. Ufuq is a normal app, and you can go back to your TV's original interface at any time from the settings.</p></details>
+    <details><summary>How do I update Ufuq?</summary><p>Ufuq checks for updates automatically and offers you the new version. You can also update any time from Downloader with the same code, and your settings stay as they are.</p></details>
+    <details><summary>How do I make the Home button open Ufuq?</summary><p>Many devices let you choose Ufuq as the home screen from Ufuq's Settings › Home button. On Google TV, install the free Button Mapper app from the store; the steps are written on that same page inside Ufuq.</p></details>
+    <details><summary>Does it work in any country?</summary><p>Yes. Pick your city or let Ufuq detect it, and the prayer calculation method is set for your country.</p></details>
+    <details><summary>Does it work on Samsung or LG TVs?</summary><p>No, these TVs don't run Android. Ufuq is for Android TV and Google TV only, including TCL, Toshiba, Xiaomi and streaming boxes.</p></details>
+    <details><summary>I have a problem or a suggestion. How do I reach you?</summary><p>Message us on our Telegram channel <a href="https://t.me/ufuqtv" style="color:var(--amber)">t.me/ufuqtv</a>.</p></details>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div>
+    <img src="../logo/ufuq-logo.svg" alt="Ufuq" width="75" height="40">
+    <small>The Tajweed Mushaf and Tafsir are used with permission from the King Saud University Electronic Mushaf project. Adhan recited by Mostafa Gaber.</small>
+  </div>
+  <div class="soc">
+    <a href="https://t.me/ufuqtv">Telegram</a>
+    <a href="https://facebook.com/ufuqtv">Facebook</a>
+    <a href="https://instagram.com/ufuqtv.app">Instagram</a>
+    <a href="https://youtube.com/@ufuqtvapp">YouTube</a>
+    <a href="https://x.com/ufuqtv">X</a>
+    <a href="https://whatsapp.com/channel/0029VbEZHZqAzNbtbVrol51a">WhatsApp</a>
+    <a href="https://github.com/mohamedalfarrag/Ufuq">GitHub</a>
+  </div>
+</div></footer>
+
+<script>
+function tabs(id,img,cap,stage){
+  document.querySelectorAll('#'+id+' button').forEach(b=>b.addEventListener('click',()=>{
+    document.querySelectorAll('#'+id+' button').forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    document.getElementById(img).src=document.getElementById(img).src.replace(/[^/]+\.jpg$/,b.dataset.img+'.jpg');
+    document.getElementById(cap).textContent=b.dataset.cap;
+    if(stage)document.getElementById(stage).classList.toggle('vv',!!b.dataset.veil);
+  }));
+}
+tabs('tabs1','img1','cap1');
+tabs('tabs2','img2','cap2','stage2');
+</script>
+</body>
+</html>
