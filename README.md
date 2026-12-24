@@ -1,7 +1,12 @@
-# Ufuq | أفق
+# Ufuq TV Launcher | لانشر أفق
 
-**A lightweight Arabic home screen for Android TV and Google TV.**
-**واجهة رئيسية عربية خفيفة لتلفزيونات Android TV وGoogle TV.**
+**Ufuq TV Launcher — a free Arabic launcher for Android TV and Google TV.**
+**أفق لانشر عربي للتلفاز، ويُعد من أفضل لانشر عربي Android TV للعائلة: واجهة رئيسية مجانية بلا إعلانات.**
+
+- Package: `com.ufuq.launcher`
+- Downloader code: `1954475`
+- Website: https://mohamedalfarrag.github.io/Ufuq/
+- Official accounts: [Facebook](https://facebook.com/ufuqtv) · [Instagram](https://instagram.com/ufuqtv.app) · [YouTube](https://youtube.com/@ufuqtvapp) · [X](https://x.com/ufuqtv) · [Telegram](https://t.me/ufuqtv)
 
 Ufuq brings essential daily information and entertainment features together in one convenient, customizable TV interface.
 
@@ -51,7 +56,7 @@ Ufuq is an Arabic home screen designed for Android TV and Google TV. It provides
 
 ## Contact
 
-Follow updates and send your suggestions on the Ufuq Telegram channel: **[t.me/ufuqtv](https://t.me/ufuqtv)**
+Follow updates and send your suggestions: [Telegram](https://t.me/ufuqtv) · [Facebook](https://facebook.com/ufuqtv) · [Instagram](https://instagram.com/ufuqtv.app) · [YouTube](https://youtube.com/@ufuqtvapp) · [X](https://x.com/ufuqtv) · [Website](https://mohamedalfarrag.github.io/Ufuq/)
 
 ## Credits
 
@@ -113,7 +118,7 @@ https://github.com/mohamedalfarrag/Ufuq/releases/latest/download/Ufuq.apk
 
 ## تواصل معنا
 
-تابع التحديثات وأرسل اقتراحاتك على قناة أفق في تليجرام: **[t.me/ufuqtv](https://t.me/ufuqtv)**
+تابع التحديثات وأرسل اقتراحاتك: [تليجرام](https://t.me/ufuqtv) · [فيسبوك](https://facebook.com/ufuqtv) · [إنستغرام](https://instagram.com/ufuqtv.app) · [يوتيوب](https://youtube.com/@ufuqtvapp) · [X](https://x.com/ufuqtv) · [الموقع الرسمي](https://mohamedalfarrag.github.io/Ufuq/)
 
 ## الحقوق
 
